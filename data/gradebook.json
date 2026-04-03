@@ -1,0 +1,83 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Alice Johnson"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith"
+    },
+    {
+      "id": 3,
+      "name": "Carol White"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS101",
+      "title": "Intro to Computer Science"
+    },
+    {
+      "code": "MA101",
+      "title": "Calculus I"
+    },
+    {
+      "code": "PH101",
+      "title": "Physics I"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_id": 1,
+      "course_code": "CS101",
+      "grades": [
+        88.0,
+        92.0,
+        95.0
+      ]
+    },
+    {
+      "student_id": 1,
+      "course_code": "MA101",
+      "grades": [
+        75.0,
+        80.0
+      ]
+    },
+    {
+      "student_id": 2,
+      "course_code": "CS101",
+      "grades": [
+        70.0,
+        65.0,
+        78.0
+      ]
+    },
+    {
+      "student_id": 2,
+      "course_code": "PH101",
+      "grades": [
+        85.0,
+        90.0
+      ]
+    },
+    {
+      "student_id": 3,
+      "course_code": "MA101",
+      "grades": [
+        92.0,
+        96.0,
+        100.0
+      ]
+    },
+    {
+      "student_id": 3,
+      "course_code": "PH101",
+      "grades": [
+        88.0,
+        91.0
+      ]
+    }
+  ]
+}
